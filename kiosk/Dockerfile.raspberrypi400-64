@@ -2,7 +2,7 @@
 # balena picks this over Dockerfile.template for raspberrypi400-64 fleets.
 # The Pi 400 uses the same browser image as the Pi 4.
 # renovate: datasource=github-tags depName=balenasolutions/browser versioning=loose
-ARG BROWSER_VERSION=3.0.4
+ARG BROWSER_VERSION=3.0.5
 FROM bh.cr/balenasolutions/browser-raspberrypi4-64/$BROWSER_VERSION AS base
 LABEL maintainer="https://github.com/ketilmo"
 

@@ -3,7 +3,7 @@
 # matching Dockerfile.<device-type> (Raspberry Pi) or Dockerfile.<arch>
 # (armv7hf) over it.
 # renovate: datasource=github-tags depName=balenasolutions/browser versioning=loose
-ARG BROWSER_VERSION=3.0.4
+ARG BROWSER_VERSION=3.0.5
 FROM bh.cr/balenasolutions/browser-generic-%%BALENA_ARCH%%/$BROWSER_VERSION AS base
 LABEL maintainer="https://github.com/ketilmo"
 

@@ -1,7 +1,7 @@
 # Raspberry Pi image of the browser block (Raspberry Pi-patched Chromium).
 # balena picks this over Dockerfile.template for raspberrypi5 fleets.
 # renovate: datasource=github-tags depName=balenasolutions/browser versioning=loose
-ARG BROWSER_VERSION=3.0.4
+ARG BROWSER_VERSION=3.0.5
 FROM bh.cr/balenasolutions/browser-raspberrypi5/$BROWSER_VERSION AS base
 LABEL maintainer="https://github.com/ketilmo"
 
