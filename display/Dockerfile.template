@@ -1,5 +1,5 @@
 # renovate: datasource=github-tags depName=balenasolutions/display versioning=loose
-ARG DISPLAY_VERSION=0.3.2
+ARG DISPLAY_VERSION=0.4.0
 FROM bh.cr/balenasolutions/display-%%BALENA_ARCH%%/$DISPLAY_VERSION AS base
 LABEL maintainer="https://github.com/ketilmo"
 
