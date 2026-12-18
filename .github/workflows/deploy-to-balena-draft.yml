@@ -30,7 +30,7 @@ jobs:
       - name: Build on Balena with ${{ matrix.architecture }} architecture (attempt 1)
         id: build1
         continue-on-error: true
-        uses: balena-io/deploy-to-balena-action@3653c472f0bb6a9885110328b28c3a80470b3b63 # v2.3.1
+        uses: balena-io/deploy-to-balena-action@81d4748627c3a743f5a704b07e063be98ca68083 # v2.3.5
         with:
           balena_token: ${{ secrets.BALENA_DRAFT_API_KEY }}
           fleet: ${{ vars.BALENA_DRAFT_FLEET }}-${{ matrix.architecture }}
@@ -40,7 +40,7 @@ jobs:
         id: build2
         if: steps.build1.outcome == 'failure'
         continue-on-error: true
-        uses: balena-io/deploy-to-balena-action@3653c472f0bb6a9885110328b28c3a80470b3b63 # v2.3.1
+        uses: balena-io/deploy-to-balena-action@81d4748627c3a743f5a704b07e063be98ca68083 # v2.3.5
         with:
           balena_token: ${{ secrets.BALENA_DRAFT_API_KEY }}
           fleet: ${{ vars.BALENA_DRAFT_FLEET }}-${{ matrix.architecture }}
@@ -50,7 +50,7 @@ jobs:
         id: build3
         if: steps.build1.outcome == 'failure' && steps.build2.outcome == 'failure'
         continue-on-error: true
-        uses: balena-io/deploy-to-balena-action@3653c472f0bb6a9885110328b28c3a80470b3b63 # v2.3.1
+        uses: balena-io/deploy-to-balena-action@81d4748627c3a743f5a704b07e063be98ca68083 # v2.3.5
         with:
           balena_token: ${{ secrets.BALENA_DRAFT_API_KEY }}
           fleet: ${{ vars.BALENA_DRAFT_FLEET }}-${{ matrix.architecture }}
@@ -60,7 +60,7 @@ jobs:
         id: build4
         if: steps.build1.outcome == 'failure' && steps.build2.outcome == 'failure' && steps.build3.outcome == 'failure'
         continue-on-error: true
-        uses: balena-io/deploy-to-balena-action@3653c472f0bb6a9885110328b28c3a80470b3b63 # v2.3.1
+        uses: balena-io/deploy-to-balena-action@81d4748627c3a743f5a704b07e063be98ca68083 # v2.3.5
         with:
           balena_token: ${{ secrets.BALENA_DRAFT_API_KEY }}
           fleet: ${{ vars.BALENA_DRAFT_FLEET }}-${{ matrix.architecture }}
@@ -68,7 +68,7 @@ jobs:
 
       - name: Build on Balena with ${{ matrix.architecture }} architecture (attempt 5)
         if: steps.build1.outcome == 'failure' && steps.build2.outcome == 'failure' && steps.build3.outcome == 'failure' && steps.build4.outcome == 'failure'
-        uses: balena-io/deploy-to-balena-action@3653c472f0bb6a9885110328b28c3a80470b3b63 # v2.3.1
+        uses: balena-io/deploy-to-balena-action@81d4748627c3a743f5a704b07e063be98ca68083 # v2.3.5
         with:
           balena_token: ${{ secrets.BALENA_DRAFT_API_KEY }}
           fleet: ${{ vars.BALENA_DRAFT_FLEET }}-${{ matrix.architecture }}
