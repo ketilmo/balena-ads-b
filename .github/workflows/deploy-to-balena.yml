@@ -26,7 +26,7 @@ jobs:
           sync_tag: false
 
       - name: Deploy to Balena
-        uses: balena-io/deploy-to-balena-action@3653c472f0bb6a9885110328b28c3a80470b3b63 # v2.3.1
+        uses: balena-io/deploy-to-balena-action@c76e5130ed58f5e27fa8e2ea7edda3c2b62592dd # v2.3.6
         with:
           balena_token: ${{ secrets.BALENA_TOKEN }}
           fleet: ${{ vars.FLEET }}
