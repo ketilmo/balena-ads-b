@@ -247,6 +247,15 @@ then
      	MLAT_SERVER+=("--server=feed.planetrack.ai:31090")
       	# MLAT_SERVER+=("--results beast,listen,39008")
 fi
+if [ -z "$KOLUJE_ENABLE" ]
+then
+	echo "Koluje disabled, skipping."
+ else
+	echo "Koluje service enabled."
+	adsb="true"
+	# Koluje does not offer MLAT, so there is no MLAT_SERVER entry.
+	ADSB_NET_CONNECTOR+=("--net-connector=feed.koluje.pl,30004,beast_reduce_plus_out")
+fi
 
 # End defining all the required configuration variables.
 
